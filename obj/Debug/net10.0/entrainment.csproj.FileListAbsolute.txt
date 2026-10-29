@@ -1,0 +1,15 @@
+C:\Users\ayoub\source\repos\entrainment\entrainment\bin\Debug\net10.0\entrainment.exe
+C:\Users\ayoub\source\repos\entrainment\entrainment\bin\Debug\net10.0\entrainment.deps.json
+C:\Users\ayoub\source\repos\entrainment\entrainment\bin\Debug\net10.0\entrainment.runtimeconfig.json
+C:\Users\ayoub\source\repos\entrainment\entrainment\bin\Debug\net10.0\entrainment.dll
+C:\Users\ayoub\source\repos\entrainment\entrainment\bin\Debug\net10.0\entrainment.pdb
+C:\Users\ayoub\source\repos\entrainment\entrainment\obj\Debug\net10.0\entrainment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ayoub\source\repos\entrainment\entrainment\obj\Debug\net10.0\entrainment.AssemblyInfoInputs.cache
+C:\Users\ayoub\source\repos\entrainment\entrainment\obj\Debug\net10.0\entrainment.AssemblyInfo.cs
+C:\Users\ayoub\source\repos\entrainment\entrainment\obj\Debug\net10.0\entrainment.csproj.CoreCompileInputs.cache
+C:\Users\ayoub\source\repos\entrainment\entrainment\obj\Debug\net10.0\entrainment.dll
+C:\Users\ayoub\source\repos\entrainment\entrainment\obj\Debug\net10.0\refint\entrainment.dll
+C:\Users\ayoub\source\repos\entrainment\entrainment\obj\Debug\net10.0\entrainment.pdb
+C:\Users\ayoub\source\repos\entrainment\entrainment\obj\Debug\net10.0\entrainment.genruntimeconfig.cache
+C:\Users\ayoub\source\repos\entrainment\entrainment\obj\Debug\net10.0\ref\entrainment.dll
+C:\Users\ayoub\source\repos\entrainment\entrainment\obj\Debug\net10.0\entrainm.7835EBCD.Up2Date
