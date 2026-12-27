@@ -1,54 +1,16 @@
-﻿using System.ComponentModel.Design;
-using System.Runtime.CompilerServices;
-using System.Runtime.InteropServices;
+// Dessine un rectangle vide avec des étoiles.
+const int hauteur = 4;
+const int largeur = 6;
 
-Console.WriteLine("Hello, World!");
- 
-
-
-for (int i = 0; i < 4; i++)
+for (int ligne = 0; ligne < hauteur; ligne++)
 {
-   
-    for (int j = 0; j < 6; j++)
+    for (int colonne = 0; colonne < largeur; colonne++)
     {
-       
+        bool estSurLeBord = ligne == 0 || ligne == hauteur - 1
+            || colonne == 0 || colonne == largeur - 1;
 
-        if (i == 0||i==3)
-        {
-            Console.Write("*");
-            if (j == 5)
-            {
-                Console.WriteLine("");
-            }
-
-        }
-        else
-        {
-            if (j == 0 || j == 5)
-            {
-                Console.Write("*");
-            }
-            else
-            {
-                Console.Write(" ");
-            }
-            if (j == 5)
-            {
-                Console.WriteLine("");
-            }
-        }
-
-
-      
-
+        Console.Write(estSurLeBord ? "*" : " ");
     }
 
-
+    Console.WriteLine();
 }
-
-
-
-
-
-
-
